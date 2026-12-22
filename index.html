@@ -52,6 +52,7 @@ function draw() { // define a function called 'draw'
 
     for (let i = 0; i < data.length; i++) { // loop through all frequencies in our data
         const height = data[i];
+        ctx.fillStyle = `hsl(${i / data.length * 360 + 5}, 80%, 60%)`;
         ctx.fillStyle = "purple";
 
         ctx.fillRect(

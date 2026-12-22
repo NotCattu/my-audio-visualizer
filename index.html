@@ -54,7 +54,7 @@ const cy = canvas.height / 2;
 const size = Math.min(cx, cy);
 const bass = data[2] / 255;
 const radius = size * (0.25 + bass * 0.15);
-const spin = performance.now() / 3000;
+const spin = performance.now() / 1000;
 
 ctx.lineWidth = 3;
 ctx.lineCap = "round";
